@@ -1,0 +1,219 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 中文(简体，中国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+ID_form1 DIALOGEX 200, 100, 524, 292
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "GLCM"
+FONT 9, "宋体", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "浏览",ID_cmdBrow,246,31,51,16
+    PUSHBUTTON      "计算",ID_cmdGLCM,129,60,55,16
+    PUSHBUTTON      "批量计算",ID_cmdGLCMBat,190,59,62,16
+    COMBOBOX        ID_cboFile,14,32,217,15,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "请选择一个位图文件：",IDC_STATIC,7,14,152,16
+    CONTROL         "",ID_pic1,"Static",SS_BLACKFRAME,14,98,122,113
+    CONTROL         "缩放图片",ID_chkStretch,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,86,223,41,10
+    LTEXT           "GLCM参数d：",IDC_STATIC,15,65,45,8
+    PUSHBUTTON      "退出",ID_cmdExit,258,59,40,16
+    EDITTEXT        ID_txtD,65,61,46,15,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtASM,181,99,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtContrast,181,112,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtCorrelation,181,126,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtVariance,180,140,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtHomogeneity,181,155,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtSumAverage,181,168,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtSumVar,180,184,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtSumEntropy,179,196,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtEntropy,179,210,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtDiffVar,180,225,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtDiffEntropy,274,97,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtDissimilarity,274,110,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtMean,274,124,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtClusterShade,273,138,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtClusterProm,274,153,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtMaxProb,274,166,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtMinProb,273,182,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtStrength,272,194,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtMassX,272,208,48,12,ES_AUTOHSCROLL
+    EDITTEXT        ID_txtMassY,273,223,48,12,ES_AUTOHSCROLL
+    LTEXT           "ASM：",IDC_STATIC,140,100,36,8
+    LTEXT           "Contrast：",IDC_STATIC,140,113,36,8
+    LTEXT           "Correlation：",IDC_STATIC,140,129,36,8
+    LTEXT           "Variance：",IDC_STATIC,141,144,36,8
+    LTEXT           "Homogeneity：",IDC_STATIC,139,157,36,8
+    LTEXT           "SumAverage：",IDC_STATIC,140,171,36,8
+    LTEXT           "SumVar：",IDC_STATIC,140,186,36,8
+    LTEXT           "SumEntropy：",IDC_STATIC,139,199,36,8
+    LTEXT           "Entropy：",IDC_STATIC,139,213,36,8
+    LTEXT           "DiffVar：",IDC_STATIC,137,226,36,8
+    LTEXT           "DiffEntropy：",IDC_STATIC,232,99,36,8
+    LTEXT           "Dissimilarity：",IDC_STATIC,232,112,36,8
+    LTEXT           "Mean：",IDC_STATIC,232,126,36,8
+    LTEXT           "ClusterShade：",IDC_STATIC,232,140,36,8
+    LTEXT           "ClusterProm：",IDC_STATIC,232,156,36,8
+    LTEXT           "MaxProb：",IDC_STATIC,232,169,36,8
+    LTEXT           "MinProb：",IDC_STATIC,231,184,36,8
+    LTEXT           "Strength：",IDC_STATIC,231,198,36,8
+    LTEXT           "MassX：",IDC_STATIC,229,210,36,8
+    LTEXT           "MassY：",IDC_STATIC,231,226,36,8
+END
+
+ID_frmBatch DIALOGEX 0, 0, 309, 197
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "批量计算"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "一类图像文件目录：",IDC_STATIC,15,19,71,15
+    COMBOBOX        ID_cboImgPath,27,35,206,17,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "浏览",ID_cmdBrowImgPath,242,35,40,13
+    LTEXT           "本类图像类别标签：",IDC_STATIC,18,50,71,16
+    EDITTEXT        ID_txtClassLabel,102,51,78,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "批量计算GLCM特征值",ID_cmdCalcBatch,184,49,99,14
+    LTEXT           "Static",ID_lblStatusBatch,25,69,132,15
+    CONTROL         "",ID_proBatch,"msctls_progress32",WS_BORDER,188,68,81,15
+    GROUPBOX        "批量计算图像GLCM特征结果存入数据库",IDC_STATIC,15,7,280,81
+    LTEXT           "阳性类别：",IDC_STATIC,78,99,46,9
+    COMBOBOX        ID_cboPosi,76,111,48,12,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "V.S.",ID_lblVS,132,99,46,21
+    LTEXT           "阴性类别：",IDC_STATIC,184,100,46,9
+    COMBOBOX        ID_cboNega,182,110,48,12,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "特征文件保存在：",IDC_STATIC,18,123,51,16
+    COMBOBOX        ID_cboDataFile,70,125,142,12,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "浏览",ID_cmdBrowDataFile,220,124,40,13
+    LTEXT           "核函数：",IDC_STATIC,20,141,34,11
+    COMBOBOX        ID_cboKernels,64,139,142,12,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "其他参数：",IDC_STATIC,207,141,41,9
+    EDITTEXT        ID_txtParams,246,139,44,12,ES_AUTOHSCROLL
+    LTEXT           "交叉验证",IDC_STATIC,20,155,34,11
+    COMBOBOX        ID_cboFold,65,152,48,12,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "训练模型",ID_cmdTrain,177,155,46,10
+    PUSHBUTTON      "生成model模型...",ID_cmdGenModel,229,154,60,10
+    LTEXT           "Static",ID_lblStatusSVM,23,168,124,11
+    GROUPBOX        "支持向量机分类",IDC_STATIC,18,88,275,92
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    ID_form1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 517
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 285
+    END
+
+    ID_frmBatch, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 190
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RT_MANIFEST
+//
+
+1                       RT_MANIFEST             "XpStyles.exe.manifest"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON                    "main.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+ID_form1 AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+ID_frmBatch AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+#endif    // 中文(简体，中国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
